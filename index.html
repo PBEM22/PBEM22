@@ -111,6 +111,7 @@
   fieldset{border:1px solid var(--line); border-radius:8px; background:#fff; margin:0 0 12px; padding:12px 14px}
   legend{font-size:12px; font-weight:700; color:var(--navy); padding:0 6px}
   .row{display:grid; grid-template-columns:1fr 1fr; gap:10px}
+  .row.one{grid-template-columns:1fr}
   .row-3{display:grid; grid-template-columns:1fr 1fr 1fr; gap:10px}
   label.f{display:block; font-size:11.5px; color:var(--muted); margin:6px 0 4px}
   select,input[type=number],input[type=text]{
@@ -249,7 +250,7 @@
         <h1>대관 사전검토와 예상 견적</h1>
         <p>공개된 시설 안내와 요율표로 반입구·수용인원·리깅 조건을 확인하고, 항목별 예상 금액을 계산합니다.</p>
       </div>
-      <div class="src">1층 평면도 PDF, 대관료 산정 기준, 부대시설 사용료<br>금액은 공개 요율표 기준의 예상치이며 실제 청구액과 다를 수 있습니다.</div>
+      <div class="src">1층 평면도 PDF, 대관료 산정 기준, 부대시설 사용료<br>표시 금액은 공개 요율표 기준의 예상치이며, 실제 청구액과 다를 수 있습니다.</div>
     </div>
 
     <div class="presets">
@@ -262,7 +263,7 @@
       <div>
         <fieldset>
           <legend>행사 조건</legend>
-          <div class="row">
+          <div class="row one">
             <div>
               <label class="f" for="venue">공연장</label>
               <select id="venue">

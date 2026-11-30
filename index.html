@@ -40,7 +40,7 @@
   nav.tabs button:hover{color:var(--navy)}
 
   /* layout */
-  main{padding:22px 0 40px}
+  main.wrap{padding-top:24px; padding-bottom:40px}
   .page{display:none}
   .page.active{display:block}
   .lead{display:flex; align-items:flex-end; justify-content:space-between; gap:16px; margin-bottom:14px}
@@ -464,15 +464,15 @@ function cellDay(y,m,d){
   td.appendChild(num);
   var shown=0;
   evs.forEach(function(e){
-    if(shown<3){
+    if(shown<2){
       var s=document.createElement('span');
       s.className='chip '+e.kind;
-      s.textContent=e.title;
+      s.textContent=e.title; s.title=e.title+' · '+e.venue+' · '+e.time;
       td.appendChild(s); shown++;
     }
   });
-  if(evs.length>3){
-    var more=document.createElement('span'); more.className='chip more'; more.textContent='+'+(evs.length-3)+'건';
+  if(evs.length>2){
+    var more=document.createElement('span'); more.className='chip more'; more.textContent='+'+(evs.length-2)+'건';
     td.appendChild(more);
   }
   td.addEventListener('click', function(){ selected=k; renderCalendar(); });

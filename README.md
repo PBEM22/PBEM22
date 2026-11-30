@@ -4,7 +4,7 @@
 
 ## 확인 주소
 
-https://htmlpreview.github.io/?https://github.com/PBEM22/PBEM22/blob/gh-pages/index.html
+https://pbem22.github.io/PBEM22/
 
 ## 화면
 

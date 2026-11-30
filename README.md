@@ -2,6 +2,10 @@
 
 한국체육산업개발(주) 2026년도 공공데이터 활용 경진대회 출품작의 서비스 확인용 정적 목업입니다.
 
+## 확인 주소
+
+https://htmlpreview.github.io/?https://github.com/PBEM22/PBEM22/blob/gh-pages/index.html
+
 ## 화면
 
 - **공개 캘린더**: 공연·대관 일정과 출입문·구역 통제, 잔디 개방 여부, 주차 예상을 날짜별로 확인

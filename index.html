@@ -607,7 +607,7 @@ function calc(){
     ['분장실', document.getElementById('optDressing').checked?('일당 × '+eventDays+'일'):'미사용', dressing],
     ['판매 부스', num('boothArea')>0?('30,000원 × '+num('boothArea')+'㎡ × '+eventDays+'일'):'미사용', booth],
     ['장내정리비', '500원 × 관객 '+fmt(audience)+'명 × '+eventDays+'일', cleanup],
-    ['관람권 수수료', document.getElementById('paid').checked?('액면가의 6% × '+fmt(num('paidCount'))+'명 × '+we+'+'+wd+'일'):'미발행', commission]
+    ['관람권 수수료', document.getElementById('paid').checked?('액면가의 6% × '+fmt(num('paidCount'))+'명 × '+eventDays+'일'):'미발행', commission]
   ];
 
   var q='<thead><tr><th>항목</th><th>산식</th><th style="width:120px;text-align:right">금액(원)</th></tr></thead><tbody>';

@@ -162,7 +162,11 @@
     .lead{flex-direction:column; align-items:flex-start}
     .lead .src{text-align:left}
     table.cal td{height:72px}
-    .row,.row-3{grid-template-columns:1fr}
+    .row,.row.one,.row-3{grid-template-columns:1fr}
+  }
+  @media (max-width:640px){
+    .brand span{display:none}
+    .topbar{height:52px}
   }
   @media print{
     header,nav.tabs,footer,.presets,.printbtn,.lead .src{display:none}
